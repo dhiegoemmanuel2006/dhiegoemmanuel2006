@@ -19,6 +19,10 @@ I build pipelines and agents that run in production, and I care about what they 
 | [scrapping-noticias-email-sender](https://github.com/dhiegoemmanuel2006/scrapping-noticias-email-sender) | Scrapes news portals, filters with two LangGraph agents and delivers an HTML newsletter by email | Python, LangGraph, Gemini |
 | [curriculo](https://dhiegoemmanuel2006.github.io/curriculo/) | Resume as a web page | HTML, CSS |
 
+## Curriculum
+
+Full resume as a web page: [dhiegoemmanuel2006.github.io/curriculo](https://dhiegoemmanuel2006.github.io/curriculo/). It prints to a single A4 page from the browser.
+
 ## Stack
 
 - **Languages:** Python, Go, TypeScript, SQL
