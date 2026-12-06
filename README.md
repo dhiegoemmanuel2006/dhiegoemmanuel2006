@@ -1,19 +1,38 @@
-### AI Engineer & AI Developer| Software Engineering @ UFG
-Building scalable data architectures and integrating AI into automated workflows.
+# Dhiego Andrade
 
-## Graduating
-Software Engineering | Federal University of Goias(UFG)
+**Data and AI analyst building production LLM systems.** Software Engineering student at UFG (Federal University of Goiás), currently working with marketing data and AI agents at ChatPlus.
 
-## Tech Stack & Tools
-* **Languages:** Python, Go, SQL
-* **AI & Automation:** n8n, LLM Integration, AI Automation Workflows
-* **Data & Orchestration:** Apache Airflow, Apache Kafka, Docker
-* **Databases:** PostgreSQL, Supabase, Redis
+I build pipelines and agents that run in production, and I care about what they cost per run and how their output is measured.
 
-## Current Focus
-* Developing Data Pipelines and AI Agents
-* Event Streaming and Data Architecture
-* Software Engineering and AI Engineering
+## What I am working on
 
+- Shipping LLM features with retrieval, evaluation and cost tracking
+- Cloud deployment on GCP: Cloud Run, Vertex AI, budget control
+- Turning manual reporting into reproducible pipelines
 
+## Projects
 
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [ai-agent-chat](https://github.com/dhiegoemmanuel2006/ai-agent-chat) | Support agent with RAG over a product manual, session history and file upload. Hermetic test suite, Docker Compose | Python, CrewAI, FastAPI, Postgres, MinIO |
+| [analise-campanha](https://github.com/dhiegoemmanuel2006/analise-campanha) | Turns a WhatsApp campaign spreadsheet into a client-ready report. Cut report time by around 90% in the original workflow | Python, Pandas |
+| [scrapping-noticias-email-sender](https://github.com/dhiegoemmanuel2006/scrapping-noticias-email-sender) | Scrapes news portals, filters with two LangGraph agents and delivers an HTML newsletter by email | Python, LangGraph, Gemini |
+| [curriculo](https://dhiegoemmanuel2006.github.io/curriculo/) | Resume as a web page | HTML, CSS |
+
+## Stack
+
+- **Languages:** Python, Go, TypeScript, SQL
+- **AI:** LLM APIs, multi-agent orchestration with LangGraph and CrewAI, prompt engineering, RAG
+- **Data:** Pandas, Airflow, Kafka, PostgreSQL, Redis, dbt
+- **Cloud and DevOps:** GCP, Docker, Terraform, GitHub Actions
+- **Automation:** n8n, Power BI, Looker Studio
+
+## Recognition
+
+- Student Ambassador in Artificial Intelligence, Google 2026
+- Honorable mention, Maratona SBC de Computação 2026
+- Olimpíada Brasileira de Informática 2026, senior level
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/dhiegoandrade/) · [Email](mailto:dhiego12052006@gmail.com) · Brasília, Brazil
